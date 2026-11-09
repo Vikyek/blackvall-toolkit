@@ -81,3 +81,7 @@
 **Vulnerability:** A command injection vulnerability existed where `subprocess.run(["git", "branch", "-d", branch])` and `git push --delete` allowed option injection if a branch name started with a dash.
 **Learning:** `git` and other CLI tools can interpret arguments that start with `-` as options rather than positional arguments.
 **Prevention:** Always use `--` in subprocess calls to explicitly denote the end of options and the beginning of positional arguments (e.g. `subprocess.run(["git", "branch", "-d", "--", branch])`).
+## 2025-03-09 - Prevent option injection in vras-submodule
+**Vulnerability:** The vras-submodule script used `git submodule` commands without the `--` separator, allowing option injection if a module name starts with a dash.
+**Learning:** Like other git commands, `git submodule` requires `--` before positional arguments to prevent malicious options from being executed.
+**Prevention:** Always use `--` in `git submodule` calls taking arbitrary module names.
