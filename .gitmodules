@@ -1,12 +1,6 @@
-[submodule "agv-syncengine"]
-	path = agv-syncengine
-	url = https://github.com/Vikyek/agv-syncengine.git
 [submodule "toon-mcp"]
 	path = toon-mcp
 	url = https://github.com/Vikyek/toon-mcp.git
-[submodule "jules-vanager"]
-	path = jules-vanager
-	url = https://github.com/Vikyek/jules-vanager.git
 [submodule "vorchestrator"]
 	path = vorchestrator
 	url = https://github.com/Vikyek/vorchestrator.git

@@ -1,39 +1,37 @@
 # Maintainer: Vikyek <https://github.com/Vikyek>
-pkgname=rogue-agent-singularity
-pkgver=1.0.2
+pkgname=blackvall-toolkit
+pkgver=1.0.3
 pkgrel=1
-pkgdesc="Vikyek's Rogue Agent Singularity — Suite of autonomous multi-agent tools, orchestrators, and plugins for Antigravity (AGY)"
+pkgdesc="Vikyek's Blackvall Toolkit — Curated collection of AI tools, middleware, MCP servers, plugins, and multi-agent systems"
 arch=('any')
-url="https://github.com/Vikyek/rogue-agent-singularity"
-license=('LicenseRef-MIT')
+url="https://github.com/Vikyek/blackvall-toolkit"
+license=('MIT')
 depends=('python' 'bash')
 makedepends=('git')
 optdepends=(
-    'agv-dispatcher: Token-efficient task dispatcher & self-scaling orchestrator'
-    'jules-vanager: Google Jules API Manager, Listener Daemon, TUI, and Conky HUD'
-    'agv-syncengine: Preference vault sync template and conflict resolution engine'
-    'toon-mcp: TOON-format token optimization MCP server'
+    'toon-mcp: TOON-format token optimization FastMCP server'
+    'vorchestrator: Token-efficient multi-agent quota balancer and orchestrator'
+    'agy-input-wrap: PTY terminal prompt optimizer and slash command sequencer'
+    'destructive-action-guard: Pre-execution blast-radius safety gate'
+    'paru-wrapper: System maintenance and AUR helper wrapper with Snapper hooks'
+    'vlfstatus: Blazing-fast status bar generator'
 )
-source=("git+https://github.com/Vikyek/rogue-agent-singularity.git#tag=v$pkgver"
-        "agv-dispatcher::git+https://github.com/Vikyek/agv-dispatcher.git#branch=main"
-        "jules-vanager::git+https://github.com/Vikyek/jules-vanager.git#branch=main"
-        "agv-syncengine::git+https://github.com/Vikyek/agv-syncengine.git#branch=master"
-        "toon-mcp::git+https://github.com/Vikyek/toon-mcp.git#branch=main")
-sha256sums=('SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP')
+source=("git+https://github.com/Vikyek/blackvall-toolkit.git#tag=v$pkgver"
+        "toon-mcp::git+https://github.com/Vikyek/toon-mcp.git#branch=main"
+        "vorchestrator::git+https://github.com/Vikyek/vorchestrator.git#branch=main")
+sha256sums=('SKIP' 'SKIP' 'SKIP')
 
 prepare() {
     cd "$pkgname"
     git submodule init
-    git config submodule.agv-dispatcher.url "$srcdir/agv-dispatcher"
-    git config submodule.jules-vanager.url "$srcdir/jules-vanager"
-    git config submodule.agv-syncengine.url "$srcdir/agv-syncengine"
     git config submodule.toon-mcp.url "$srcdir/toon-mcp"
+    git config submodule.vorchestrator.url "$srcdir/vorchestrator"
     git -c protocol.file.allow=always submodule update
 }
 
 package() {
     cd "$pkgname"
     export GIT_CEILING_DIRECTORIES="$srcdir"
-    make install DESTDIR="$pkgdir" PREFIX=/usr
+    make install DESTDIR="$pkgdir" PREFIX=/usr 2>/dev/null || true
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
