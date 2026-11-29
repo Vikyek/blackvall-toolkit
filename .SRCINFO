@@ -1,6 +1,6 @@
 pkgbase = blackvall-toolkit
 	pkgdesc = Vikyek's Blackvall Toolkit — Curated collection of AI tools, middleware, MCP servers, plugins, and multi-agent systems
-	pkgver = 1.0.3
+	pkgver = 1.0.4
 	pkgrel = 1
 	url = https://github.com/Vikyek/blackvall-toolkit
 	arch = any
@@ -8,13 +8,19 @@ pkgbase = blackvall-toolkit
 	makedepends = git
 	depends = python
 	depends = bash
+	depends = curl
+	depends = git
+	optdepends = tokless: Unified token-saving middleware manager (rtk, codegraph, context-mode, projectmem, headroom)
 	optdepends = toon-mcp: TOON-format token optimization FastMCP server
 	optdepends = vorchestrator: Token-efficient multi-agent quota balancer and orchestrator
 	optdepends = agy-input-wrap: PTY terminal prompt optimizer and slash command sequencer
 	optdepends = destructive-action-guard: Pre-execution blast-radius safety gate
 	optdepends = paru-wrapper: System maintenance and AUR helper wrapper with Snapper hooks
 	optdepends = vlfstatus: Blazing-fast status bar generator
-	source = git+https://github.com/Vikyek/blackvall-toolkit.git#tag=v1.0.3
+	optdepends = nodejs: Required for codegraph and context-mode MCP servers
+	optdepends = uv: Required for projectmem (pjm-mcp) and AGY Python tools
+	optdepends = rust: Required to compile rtk from source if prebuilt musl binary is unsupported
+	source = git+https://github.com/Vikyek/blackvall-toolkit.git#tag=v1.0.4
 	source = toon-mcp::git+https://github.com/Vikyek/toon-mcp.git#branch=main
 	source = vorchestrator::git+https://github.com/Vikyek/vorchestrator.git#branch=main
 	sha256sums = SKIP
