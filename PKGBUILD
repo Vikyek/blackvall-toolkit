@@ -10,6 +10,7 @@ depends=('python' 'bash' 'curl' 'git')
 makedepends=('git')
 optdepends=(
     'tokless: Unified token-saving middleware manager (rtk, codegraph, context-mode, projectmem, headroom)'
+    'rtk: Rust Token Killer CLI output filter for AI coding agents (installed via tokless / cargo)'
     'toon-mcp: TOON-format token optimization FastMCP server'
     'vorchestrator: Token-efficient multi-agent quota balancer and orchestrator'
     'agy-input-wrap: PTY terminal prompt optimizer and slash command sequencer'

@@ -9,6 +9,7 @@ A curated collection of AI tools, middleware, MCP servers, plugins, models, and 
 | Project | Description | Role / Interface | Repository |
 | :--- | :--- | :--- | :--- |
 | **`tokless`** | Unified token-saving middleware manager (`rtk` CLI filter, `codegraph`, `context-mode`, `projectmem`, `headroom`). | Middleware / CLI / Hooks | [`HoangP8/tokless`](https://github.com/HoangP8/tokless) |
+| **`rtk`** | Rust Token Killer — high-performance CLI output filter & hook for AI coding agents (installed via `tokless` or `cargo`). | CLI Filter / Hook | [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) |
 | **`toon-mcp`** | Pure Python FastMCP server & CLI paste wrapper for **Token-Optimized Object Notation (TOON)** JSON context compression (35%–60% savings). | FastMCP Daemon / PTY Interceptor | [`Vikyek/toon-mcp`](https://github.com/Vikyek/toon-mcp) |
 | **`vorchestrator`** | Token-efficient multi-agent quota balancer, dynamic MCP tool schema pruner, and self-scaling orchestrator. | Orchestration Engine / CLI | [`Vikyek/vorchestrator`](https://github.com/Vikyek/vorchestrator) |
 | **`agy-input-wrap`** | High-performance PTY terminal interceptor and prompt optimizer for AI coding CLIs (AGY, Claude Code, Codex, Aider). | CLI PTY Wrapper | [`Vikyek/agy-input-wrap`](https://github.com/Vikyek/agy-input-wrap) |
