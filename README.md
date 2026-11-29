@@ -13,8 +13,6 @@ A curated collection of AI tools, middleware, MCP servers, plugins, models, and 
 | **`vorchestrator`** | Token-efficient multi-agent quota balancer, dynamic MCP tool schema pruner, and self-scaling orchestrator. | Orchestration Engine / CLI | [`Vikyek/vorchestrator`](https://github.com/Vikyek/vorchestrator) |
 | **`agy-input-wrap`** | High-performance PTY terminal interceptor and prompt optimizer for AI coding CLIs (AGY, Claude Code, Codex, Aider). | CLI PTY Wrapper | [`Vikyek/agy-input-wrap`](https://github.com/Vikyek/agy-input-wrap) |
 | **`destructive-action-guard`** | Pre-execution safety gate calculating blast-radius with typed confirmation before high-risk commands. | Security Gate / Skill | [`Vikyek/destructive-action-guard`](https://github.com/Vikyek/destructive-action-guard) |
-| **`paru-wrapper`** | Feature-rich wrapper around `paru` AUR helper adding Snapper snapshots, rebuild detection, and safety hooks. | System & AUR Maintenance | [`Vikyek/paru-wrapper`](https://github.com/Vikyek/paru-wrapper) |
-| **`vlfstatus`** | Blazing-fast, ultra-lightweight status bar script for dwmblocks, i3blocks, waybar, and polybar. | System Telemetry | [`Vikyek/vlfstatus`](https://github.com/Vikyek/vlfstatus) |
 
 ---
 

@@ -14,8 +14,6 @@ optdepends=(
     'vorchestrator: Token-efficient multi-agent quota balancer and orchestrator'
     'agy-input-wrap: PTY terminal prompt optimizer and slash command sequencer'
     'destructive-action-guard: Pre-execution blast-radius safety gate'
-    'paru-wrapper: System maintenance and AUR helper wrapper with Snapper hooks'
-    'vlfstatus: Blazing-fast status bar generator'
     'nodejs: Required for codegraph and context-mode MCP servers'
     'uv: Required for projectmem (pjm-mcp) and AGY Python tools'
     'rust: Required to compile rtk from source if prebuilt musl binary is unsupported'
