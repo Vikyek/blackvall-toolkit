@@ -17,7 +17,7 @@ A curated collection of AI tools, middleware, MCP servers, plugins, models, and 
 
 ---
 
-## 🚀 Full AGY Environment Setup
+## Installation (Full AGY Environment Setup)
 
 Run the bundled setup script (or `blackvall-setup` when installed via the Arch package) to install and wire `tokless` (`rtk`, `codegraph`, `context-mode`, `projectmem`), `toon-mcp` (`~/.local/share/toon-venv`), `agy-input-wrap`, and `~/.gemini/` symlinks:
 
