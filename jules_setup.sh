@@ -59,7 +59,7 @@ info "Initializing VRAS Environment..."
 
 if [ ! -f .vault_credentials.env ]; then
     info "Creating .vault_credentials.env from .env.example template..."
-    cp .env.example .vault_credentials.env
+    install -m 600 .env.example .vault_credentials.env || warn "Failed to set permissions on .vault_credentials.env."
     warn "Please populate .vault_credentials.env with your keys."
 fi
 
