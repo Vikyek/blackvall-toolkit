@@ -3,3 +3,5 @@ package.json
 *.log
 .vault_credentials.env
 usr/
+__pycache__/
+*.pyc
